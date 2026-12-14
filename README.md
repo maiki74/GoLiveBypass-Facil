@@ -1,5 +1,7 @@
 # GoLiveBypass Fácil
 
+**Discord Phoenix com Sunbird** — [Baixe o CMD separado](https://github.com/maiki74/GoLiveBypass-Facil/releases/tag/phoenix-v1.0.0) e consulte o [guia do Phoenix](phoenix-windows/README.md). Requer o perfil WireSock do GoLive já configurado.
+
 Instala o **Equicord + plugin GoLiveBypass 2.0.18** no Discord (Windows) com **um clique**, e desinstala com outro.
 
 > [!IMPORTANT]
